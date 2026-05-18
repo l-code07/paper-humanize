@@ -7,13 +7,13 @@
 ## 安装
 
 ```bash
-claude plugins install github.com/你的用户名/paper-humanize
+claude plugins install github.com/l-code07/paper-humanize
 ```
 
 或手动安装：
 
 ```bash
-git clone https://github.com/你的用户名/paper-humanize ~/.claude/plugins/paper-humanize
+git clone https://github.com/l-code07/paper-humanize ~/.claude/plugins/paper-humanize
 ln -s ~/.claude/plugins/paper-humanize/skills/paper-humanize ~/.claude/skills/paper-humanize
 ```
 
